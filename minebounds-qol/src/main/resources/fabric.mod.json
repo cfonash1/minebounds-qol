@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "mbqol",
+  "version": "${version}",
+  "name": "MineBounds QoL",
+  "description": "Client-side HUD, notes and progress readouts. No automation, no server interaction.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.casey.mbqol.MbQolClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
